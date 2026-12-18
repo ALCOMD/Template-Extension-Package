@@ -6,4 +6,4 @@ Add the VRChat Official repository to ALCOMD. This extension contains only resou
 
 ## License
 
-[AGPL-3.0-only](LICENSE)
+[MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE), at your option.
