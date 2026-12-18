@@ -1,0 +1,39 @@
+{
+    "name": "Example Extension",
+    "description": "Adds the VRChat Official repository to ALCOMD.",
+    "localizations": {
+        "zh-CN": {
+            "description": "在 ALCOMD 中添加 VRChat 官方仓库。"
+        },
+        "ja-JP": {
+            "description": "ALCOMD に VRChat 公式リポジトリを追加します。"
+        },
+        "zh-TW": {
+            "description": "在 ALCOMD 中加入 VRChat 官方套件庫。"
+        },
+        "ko-KR": {
+            "description": "ALCOMD에 VRChat 공식 저장소를 추가합니다."
+        }
+    },
+    "author": {
+        "name": "Example Studio",
+        "email": "author@example.com"
+    },
+    "siteUrl": "https://alcomd.github.io/Template-Extension-Package/",
+    "bannerUrl": "website/alcomd-banner.png",
+    "bannerDarkUrl": "website/alcomd-banner-dark.png",
+    "faviconUrl": "website/alcomd-icon.ico",
+    "theme": {
+        "color": "#6CB6FF",
+        "variant": "tonal-spot"
+    },
+    "infoLink": {
+        "text": "GitHub",
+        "url": "https://github.com/ALCOMD/Template-Extension-Package"
+    },
+    "githubRepos": [
+        {
+            "id": "dev.example.extension"
+        }
+    ]
+}
