@@ -9,4 +9,4 @@ jobs:
     permissions:
       contents: write
       actions: write
-    uses: ALCOMD/Extension-Builder-Action/.github/workflows/release-extension.yml@a632c218a6cfa3ee2c93c25200335a8426247049
+    uses: ALCOMD/Extension-Builder-Action/.github/workflows/release-extension.yml@072f6c24cc66edf54923e970d29d94e1fae945ba
