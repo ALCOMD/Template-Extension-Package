@@ -1,0 +1,32 @@
+{
+    "schema": 1,
+    "id": "dev.example.extension",
+    "displayName": "Example Extension",
+    "description": "Adds the VRChat Official repository to ALCOMD.",
+    "localizations": {
+        "zh-CN": {
+            "displayName": "Example Extension",
+            "description": "在 ALCOMD 中添加 VRChat 官方仓库。"
+        },
+        "ja-JP": {
+            "displayName": "Example Extension",
+            "description": "ALCOMD に VRChat 公式リポジトリを追加します。"
+        },
+        "zh-TW": {
+            "description": "在 ALCOMD 中加入 VRChat 官方套件庫。"
+        },
+        "ko-KR": {
+            "description": "ALCOMD에 VRChat 공식 저장소를 추가합니다."
+        }
+    },
+    "version": "0.1.0",
+    "api": 1,
+    "author": {
+        "name": "Example Studio",
+        "email": "author@example.com"
+    },
+    "license": "AGPL-3.0-only",
+    "resources": {
+        "catalog": "resources/catalog.json"
+    }
+}

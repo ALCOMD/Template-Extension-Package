@@ -1,0 +1,12 @@
+name: Release extension
+on:
+  workflow_dispatch:
+  push:
+    tags: ['v*']
+permissions: {}
+jobs:
+  release:
+    permissions:
+      contents: write
+      actions: write
+    uses: ALCOMD/Extension-Builder-Action/.github/workflows/release-extension.yml@a632c218a6cfa3ee2c93c25200335a8426247049
